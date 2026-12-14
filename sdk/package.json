@@ -1,0 +1,54 @@
+{
+  "name": "@webinstudio/mina-agent-proof",
+  "version": "1.0.0",
+  "description": "MinaAgentProof: Zero-Knowledge AI Agent Spend-Policy, Vendor-Allowlist & Deliverable-Attestation zkApp + x402 Private Payment Guard built in pure TypeScript o1js (WebinStudio)",
+  "license": "MIT",
+  "author": "Juhan Lee <contact@webinstudio.kr> (WebinStudio, Republic of Korea)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./contracts": {
+      "types": "./dist/contracts/index.d.ts",
+      "import": "./dist/contracts/index.js"
+    }
+  },
+  "bin": {
+    "mina-agent-proof": "./dist/cli.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --maxWorkers=2",
+    "test:watch": "vitest --maxWorkers=2",
+    "cli": "node ./dist/cli.js",
+    "bench": "node ./dist/cli.js benchmark"
+  },
+  "engines": {
+    "node": ">=22.19.5"
+  },
+  "keywords": [
+    "mina",
+    "o1js",
+    "zkapp",
+    "zero-knowledge",
+    "ai-agent",
+    "x402",
+    "merkle-map",
+    "escrow",
+    "privacy",
+    "webinstudio"
+  ],
+  "dependencies": {
+    "o1js": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}

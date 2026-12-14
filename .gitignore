@@ -1,0 +1,10 @@
+node_modules/
+sdk/node_modules/
+sdk/dist/
+*.log
+.env
+.env.*
+*_audit_sample.json
+release/*.png
+release/*.html
+scratch/
